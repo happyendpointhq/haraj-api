@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "data": {
+    "province_id": 6,
+    "cities": [
+      {
+        "city_id": 21,
+        "name": "الرياض",
+        "name_en": "Al-Ryadh",
+        "lat": 24.7116667,
+        "lon": 46.7241667
+      },
+      {
+        "city_id": 13,
+        "name": "الخرج",
+        "name_en": "Al-Khrj",
+        "lat": 24.14833,
+        "lon": 47.305
+      },
+      {
+        "city_id": 16,
+        "name": "الدرعية",
+        "name_en": "Al-Draya",
+        "lat": 24.7513647,
+        "lon": 46.5355198
+      }
+    ]
+  }
+}

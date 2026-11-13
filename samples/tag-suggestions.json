@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "data": {
+    "keyword": "كامري",
+    "tags": [
+      {
+        "category_id": 87,
+        "tag": "كامري"
+      },
+      {
+        "category_id": 5,
+        "tag": "تويوتا"
+      },
+      {
+        "category_id": 1,
+        "tag": "حراج السيارات"
+      }
+    ]
+  }
+}

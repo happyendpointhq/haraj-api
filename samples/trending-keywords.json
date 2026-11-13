@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "data": {
+    "days": 1,
+    "keywords": [
+      {
+        "keyword": "تذاكر الهلال",
+        "score": 1
+      },
+      {
+        "keyword": "مطعم للايجار",
+        "score": 1
+      },
+      {
+        "keyword": "الهلال",
+        "score": 0.94
+      }
+    ]
+  }
+}

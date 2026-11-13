@@ -1,0 +1,58 @@
+{
+  "success": true,
+  "data": {
+    "listing_id": 180000147,
+    "title": "اودي A8L 2010 فئه خاصه",
+    "body": "🚗 للبيع: اودي A8L اكسلوزف\nالممشى: 102,000 كم قابل للزيادة\nالحالة:\n* السيارة نظيفة ومستخدمة استخدام خفيف\n* فيها رش تجميلي (نظافة فقط)\n* تم تبديل المكينة بسبب طرمبة ماء، والمكينة الحالية شغالة ممتاز\nالملاحظات:\n* تحتاج بعض الأشياء الاستهلاكية الخفيفة\n* الكفرات تحتاج تغيير\nكراسي مكي…",
+    "url": "https://haraj.com.sa/11180000147/اودي_A8L_2010_فئه_خاصه/",
+    "post_date": 1777949026,
+    "update_date": 1791558857,
+    "city": "الرياض",
+    "geo_city": "الرياض",
+    "geo_neighborhood": "الخليج",
+    "geo_hash": "th3kbv",
+    "tags": [
+      "حراج السيارات",
+      "اودي",
+      "A8,A8L"
+    ],
+    "tags_filters": [
+      "A8L"
+    ],
+    "price": {
+      "input_price": "25",
+      "formatted_price": "25"
+    },
+    "has_images": true,
+    "has_video": false,
+    "images": [
+      "https://mimg6cdn.haraj.com.sa/userfiles30/2026-05-05/1350x1800_28D8F561-6E74-4BA4-9B27-96E66DC63384.jpg",
+      "https://mimg6cdn.haraj.com.sa/userfiles30/2026-05-05/1350x1800_301A02D7-76F2-4F9E-998D-64D27C34ABB4.jpg"
+    ],
+    "thumbnail_file": "1350x1800_28D8F561-6E74-4BA4-9B27-96E66DC63384.jpg",
+    "status": true,
+    "post_type": "AD",
+    "is_promoted": false,
+    "comments_enabled": true,
+    "comment_status": 0,
+    "comment_count": 7,
+    "up_rank": 0,
+    "down_rank": 0,
+    "car_info": {
+      "model_year": 2011,
+      "mileage": 100,
+      "gear": "AUTO",
+      "fuel": "GASOLINE",
+      "condition": "USED",
+      "is_4wd": null,
+      "sell_or_waiver": "SELL",
+      "waiver_bank": null,
+      "car_or_related": "CAR"
+    },
+    "real_estate_info": null,
+    "jobs_info": null,
+    "general_info": null,
+    "post_notes": null,
+    "buy_button": null
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "data": {
+    "parent": {
+      "category_id": 5,
+      "tag": "تويوتا",
+      "name_en": "Toyota",
+      "name_ur": "ٹویوٹا",
+      "level": 2,
+      "parent_id": 1,
+      "type": "CAR",
+      "has_children": true
+    },
+    "categories": [
+      {
+        "category_id": 87,
+        "tag": "كامري",
+        "name_en": "Camry",
+        "name_ur": "کیمری",
+        "level": 3,
+        "parent_id": 5,
+        "type": "CAR",
+        "has_children": false
+      },
+      {
+        "category_id": 90,
+        "tag": "لاندكروزر",
+        "name_en": "Land Cruiser",
+        "name_ur": "لینڈ کروزر",
+        "level": 3,
+        "parent_id": 5,
+        "type": "CAR",
+        "has_children": false
+      },
+      {
+        "category_id": 93,
+        "tag": "هايلوكس",
+        "name_en": "Hilux",
+        "name_ur": "ہائلکس",
+        "level": 3,
+        "parent_id": 5,
+        "type": "CAR",
+        "has_children": false
+      }
+    ]
+  }
+}

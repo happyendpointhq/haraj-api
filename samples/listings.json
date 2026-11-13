@@ -1,0 +1,178 @@
+{
+  "success": true,
+  "data": {
+    "listings": [
+      {
+        "listing_id": 190328444,
+        "title": "يايات",
+        "body": "يايات فورد تركب من مديل98-2002\n8 لفات \nالبيع علا السوم \nتواصل( رقم الجوال يظهر عند الضغط على زر تواصل ) ",
+        "url": "https://haraj.com.sa/11190328444/يايات/",
+        "post_date": 1791715363,
+        "update_date": 1791715363,
+        "city": "القصيم",
+        "geo_city": "البدائع",
+        "geo_neighborhood": "رامات",
+        "geo_hash": "sux5dq",
+        "tags": [
+          "حراج السيارات",
+          "قطع غيار وملحقات",
+          "قطع غيار"
+        ],
+        "tags_filters": [],
+        "price": null,
+        "has_images": true,
+        "has_video": false,
+        "images": [
+          "https://mimg6cdn.haraj.com.sa/userfiles30/2026-10-11/1012x1800_C4F135E7-0C19-4AD5-A3CC-DBD5FFF06BE8.jpg"
+        ],
+        "thumbnail_file": "1012x1800_C4F135E7-0C19-4AD5-A3CC-DBD5FFF06BE8.jpg",
+        "status": true,
+        "post_type": "AD",
+        "is_promoted": false,
+        "comments_enabled": true,
+        "comment_status": 0,
+        "comment_count": 0,
+        "up_rank": 0,
+        "down_rank": 0,
+        "car_info": null,
+        "real_estate_info": null,
+        "jobs_info": null,
+        "general_info": null,
+        "post_notes": null,
+        "buy_button": null
+      },
+      {
+        "listing_id": 190218702,
+        "title": "ايفون 13 برو 128 جيجا",
+        "body": "ايفون 13 برو لم يفك استعمال شخص واحد من جرير\nنظيف الجوانب و الشاشة الأمامية بطاريته 73٪\nالخلفية منكسره من زمان و مركب عليها جراب و شغال 100٪ على السوم",
+        "url": "https://haraj.com.sa/11190218702/ايفون_13_برو_128_جيجا/",
+        "post_date": 1791566503,
+        "update_date": 1791715363,
+        "city": "القصيم",
+        "geo_city": "عنيزة",
+        "geo_neighborhood": "الفاخرية",
+        "geo_hash": "suxk2f",
+        "tags": [
+          "حراج الأجهزة",
+          "ايفون iPhone",
+          "ابل Apple"
+        ],
+        "tags_filters": [
+          "GREEN",
+          "128GB",
+          "USED"
+        ],
+        "price": {
+          "input_price": "0",
+          "formatted_price": "0"
+        },
+        "has_images": true,
+        "has_video": false,
+        "images": [
+          "https://mimg6cdn.haraj.com.sa/userfiles30/2026-10-09/956x1800_F2315D0A-1D52-4CC7-BC15-BF8B6D53E5F8.jpg",
+          "https://mimg6cdn.haraj.com.sa/userfiles30/2026-10-09/896x1800_4DD77FD5-BB1F-4084-BED2-BC8F4CA0DCE3.jpg"
+        ],
+        "thumbnail_file": "956x1800_F2315D0A-1D52-4CC7-BC15-BF8B6D53E5F8.jpg",
+        "status": true,
+        "post_type": "AD",
+        "is_promoted": false,
+        "comments_enabled": true,
+        "comment_status": 0,
+        "comment_count": 0,
+        "up_rank": 0,
+        "down_rank": 0,
+        "car_info": null,
+        "real_estate_info": null,
+        "jobs_info": null,
+        "general_info": [
+          {
+            "key": "iphone_Color",
+            "value": "GREEN"
+          },
+          {
+            "key": "iphone_Storage",
+            "value": "128GB"
+          },
+          {
+            "key": "iphone_Condition",
+            "value": "USED"
+          }
+        ],
+        "post_notes": [
+          {
+            "note": "زر اشتر بثقة يضمن لك تجربة شراء آمنة وسهلة، حيث تتم المدفوعات عبر “وفّي” وتسليم المنتج بعد الاستلام.",
+            "icon_name": "waffy",
+            "icon_url": "https://v8-cdn.haraj.com.sa/logos/waffy.png",
+            "link": "https://waffyapp.com/?utm_source=Haraj&utm_medium=Haraj-Integration&utm_campaign=Haraj-Traffic"
+          }
+        ],
+        "buy_button": {
+          "can_request_escrow": true,
+          "is_make_offer_enabled": true,
+          "name": "HARAJ_BUY_REQUEST",
+          "link": "",
+          "store_name": "HARAJ_BUY_REQUEST"
+        }
+      },
+      {
+        "listing_id": 190328442,
+        "title": "bmw e30 صدام امامي",
+        "body": "بسم الله الرحمن الرحيم \nصدام كروم امامي bmw e30  نظيف مافي عيوب \nالقطع البلاستك الي راكبه مكسره  الصور واضحه \nالمطلوب 800 ريال فقط  \nوشكرا",
+        "url": "https://haraj.com.sa/11190328442/bmw_e30_صدام_امامي/",
+        "post_date": 1791715361,
+        "update_date": 1791715361,
+        "city": "الرياض",
+        "geo_city": "الرياض",
+        "geo_neighborhood": "السلي",
+        "geo_hash": "th3k61",
+        "tags": [
+          "حراج السيارات",
+          "بي ام دبليو",
+          "الفئة الثالثة"
+        ],
+        "tags_filters": [
+          "320"
+        ],
+        "price": {
+          "input_price": "800",
+          "formatted_price": "800"
+        },
+        "has_images": true,
+        "has_video": false,
+        "images": [
+          "https://mimg6cdn.haraj.com.sa/userfiles30/2026-10-11/1024x465-1_-OIkYhRoZlA87In.jpg",
+          "https://mimg6cdn.haraj.com.sa/userfiles30/2026-10-11/1024x465-1_-me5VdpS8bllLHC.jpg"
+        ],
+        "thumbnail_file": "1024x465-1_-OIkYhRoZlA87In.jpg",
+        "status": true,
+        "post_type": "AD",
+        "is_promoted": false,
+        "comments_enabled": true,
+        "comment_status": 0,
+        "comment_count": 0,
+        "up_rank": 0,
+        "down_rank": 0,
+        "car_info": {
+          "model_year": 1985,
+          "mileage": null,
+          "gear": "MANUAL",
+          "fuel": "GASOLINE",
+          "condition": "USED",
+          "is_4wd": false,
+          "sell_or_waiver": "SELL",
+          "waiver_bank": null,
+          "car_or_related": "CAR"
+        },
+        "real_estate_info": null,
+        "jobs_info": null,
+        "general_info": null,
+        "post_notes": null,
+        "buy_button": null
+      }
+    ],
+    "page": 1,
+    "limit": 20,
+    "has_next_page": true,
+    "page_limit_reached": false
+  }
+}
