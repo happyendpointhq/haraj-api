@@ -262,6 +262,18 @@ than API calls, [contact us](https://happyendpoint.com/contact?utm_source=github
 
 ---
 
+## No-code scrapers on Apify
+
+Prefer a form to code? We publish a Haraj scraper on the Apify Store. Fill in the input, run it once or on a schedule, and export the results as JSON, CSV or Excel. Runs are billed to your own Apify account. For live data inside an app, use this API.
+
+| Actor | What it collects |
+|---|---|
+| [Haraj Scraper: Saudi Classified Ads and Cars](https://apify.com/happyendpoint/haraj-listings-search-scraper) | Search Haraj, the Saudi classifieds site, by keyword, category, city or map area. Each ad comes with title, text, price, city, date, tags, photos and author details. Filter cars by model year, body style, fuel and mileage, or follow a Haraj page link. |
+
+How the actors, this API and our datasets compare: [Haraj scraper guide](https://happyendpoint.com/haraj-scraper?utm_source=github&utm_medium=readme&utm_campaign=haraj-api). All 59 of our actors, for 27 platforms: [happyendpoint-apify-actors](https://github.com/happyendpointhq/happyendpoint-apify-actors).
+
+---
+
 ## Use it from Claude, Cursor or any MCP client
 
 RapidAPI exposes every endpoint as an MCP tool, so an AI assistant can search Haraj without
